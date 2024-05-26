@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            User x = new User("Samuel", "tafernersamuel@gmail.com");
+            x.IsValidEmail();
         }
     }
 }
