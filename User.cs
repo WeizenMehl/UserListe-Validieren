@@ -9,7 +9,7 @@ namespace UserListe_Validieren
 {
     internal class User
     {
-        private string _name = string.Empty;
+        public  string _name {  get;}
         private string _email = string.Empty;
 
         public User(string name, string email) 
@@ -22,10 +22,14 @@ namespace UserListe_Validieren
         {
             Regex x = new Regex(@".*\@.*\..*");
 
-            if (x.IsMatch(_email)) 
+            if (x.IsMatch(_email))
                 return true;
-            else 
+            else
                 return false;
+        }
+        public override string ToString()
+        {
+            return $"\n{_name}\n{_email}\n";
         }
 
     }
